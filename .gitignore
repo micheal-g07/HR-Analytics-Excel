@@ -1,0 +1,62 @@
+# ==============================
+# Microsoft Excel
+# ==============================
+
+# Temporary Excel lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+~$*.xls
+
+# Excel temporary files
+*.tmp
+*.temp
+
+# Excel recovery / backup files
+*.xlk
+
+# ==============================
+# Microsoft Office
+# ==============================
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.pdf
+~$*.pptx
+
+# ==============================
+# Operating System
+# ==============================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==============================
+# Editor / IDE
+# ==============================
+
+.vscode/
+.idea/
+
+# ==============================
+# Temporary / Backup Files
+# ==============================
+
+*.bak
+*.swp
+*.swo
+*~
+
+# ==============================
+# Generated / Temporary Folders
+# ==============================
+
+temp/
+tmp/
